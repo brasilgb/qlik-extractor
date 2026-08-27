@@ -1,60 +1,60 @@
 {
   "Filiais": [
     {
-      "Juros": "0.032866125510849",
+      "Juros": "0.032839471653363",
       "Filial": "30-BARFRAN",
-      "Margem": "0.25487072167877",
-      "Projecao": "1.0074420661594",
+      "Margem": "0.25481442940213",
+      "Projecao": "1.0082597473188",
       "CodFilial": "30",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "106943.8501",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "107030.6501",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.89119875083333",
-      "RepFaturamento": "0.011377943903279"
+      "MetaAlcancada": "0.89192208416667",
+      "RepFaturamento": "0.011369578200976"
     },
     {
-      "Juros": "0.13246194354714",
+      "Juros": "0.13270129908578",
       "Filial": "20-NOVHAMB",
-      "Margem": "0.36111978375315",
-      "Projecao": "0.55497508730978",
+      "Margem": "0.36113791018255",
+      "Projecao": "0.55956709002717",
       "CodFilial": "20",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "157100.6401",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "158400.5301",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.4909395003125",
-      "RepFaturamento": "0.016714212818742"
+      "MetaAlcancada": "0.4950016565625",
+      "RepFaturamento": "0.016826462441977"
     },
     {
-      "Juros": "0.10598350706799",
+      "Juros": "0.10627427406126",
       "Filial": "04-B.PRINC",
-      "Margem": "0.34776540838396",
-      "Projecao": "0.72910431092628",
+      "Margem": "0.3474610935997",
+      "Projecao": "0.72699339599244",
       "CodFilial": "4",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "296689.3696",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "295830.3896",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.64497689043478",
-      "RepFaturamento": "0.03156530273458"
+      "MetaAlcancada": "0.6431095426087",
+      "RepFaturamento": "0.031425266927183"
     },
     {
-      "Juros": "0.050065536115302",
+      "Juros": "0.049599863834501",
       "Filial": "08-SALVADO",
-      "Margem": "0.35209982686099",
-      "Projecao": "0.83476619828019",
+      "Margem": "0.35106139170898",
+      "Projecao": "0.84275540794203",
       "CodFilial": "8",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "332301.1597",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "335481.4797",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.73844702155556",
-      "RepFaturamento": "0.03535410358357"
+      "MetaAlcancada": "0.74551439933333",
+      "RepFaturamento": "0.035637295623867"
     },
     {
       "Juros": "0.083943585861734",
@@ -64,39 +64,39 @@
       "CodFilial": "10",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "184348.8002",
       "TicketMedio": "0",
       "MetaAlcancada": "0.76812000083333",
-      "RepFaturamento": "0.019613192393495"
+      "RepFaturamento": "0.01958287741102"
     },
     {
-      "Juros": "0.10310343202523",
+      "Juros": "0.10299167321066",
       "Filial": "06-C.BARB",
-      "Margem": "0.3568422132505",
-      "Projecao": "0.69256835421289",
+      "Margem": "0.35685635379148",
+      "Projecao": "0.69333350263868",
       "CodFilial": "6",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "177670.4201",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "177866.7101",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.61265662103448",
-      "RepFaturamento": "0.018902667813807"
+      "MetaAlcancada": "0.61333348310345",
+      "RepFaturamento": "0.018894302407235"
     },
     {
-      "Juros": "0.068983232071095",
+      "Juros": "0.069339083992497",
       "Filial": "05-GARIBAL",
-      "Margem": "0.34170929967226",
-      "Projecao": "0.81589665844394",
+      "Margem": "0.34167975981026",
+      "Projecao": "0.81745838384439",
       "CodFilial": "5",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "274266.7998",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "274791.7798",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.72175473631579",
-      "RepFaturamento": "0.029179726180966"
+      "MetaAlcancada": "0.72313626263158",
+      "RepFaturamento": "0.029190391971856"
     },
     {
       "Juros": "0.020853320620858",
@@ -106,53 +106,53 @@
       "CodFilial": "31",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "115792.8099",
       "TicketMedio": "0",
       "MetaAlcancada": "0.68113417588235",
-      "RepFaturamento": "0.012319400266713"
+      "RepFaturamento": "0.01230035887887"
     },
     {
-      "Juros": "0.10992080491553",
+      "Juros": "0.1099142057663",
       "Filial": "09-MONTTIM",
-      "Margem": "0.36374029087829",
-      "Projecao": "0.91043999402524",
+      "Margem": "0.36375134963636",
+      "Projecao": "0.91049465601683",
       "CodFilial": "9",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "249670.6599",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "249685.6499",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.80538922548387",
-      "RepFaturamento": "0.026562899689703"
+      "MetaAlcancada": "0.80543758032258",
+      "RepFaturamento": "0.026523435292108"
     },
     {
-      "Juros": "0.074904948379276",
+      "Juros": "0.074811257377477",
       "Filial": "53-BARAOCE",
-      "Margem": "0.36576503875173",
-      "Projecao": "0.72181113371015",
+      "Margem": "0.3657844846176",
+      "Projecao": "0.72271510472464",
       "CodFilial": "53",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "191557.5701",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "191797.4701",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.63852523366667",
-      "RepFaturamento": "0.020380146074863"
+      "MetaAlcancada": "0.63932490033333",
+      "RepFaturamento": "0.020374129588243"
     },
     {
-      "Juros": "0.12157170199192",
+      "Juros": "0.12152165235553",
       "Filial": "13-BROCHIE",
-      "Margem": "0.36901290269591",
-      "Projecao": "0.97960409937888",
+      "Margem": "0.36899882600976",
+      "Projecao": "0.98000755693582",
       "CodFilial": "13",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "363960.6",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "364110.5",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.86657285714286",
-      "RepFaturamento": "0.038722407000792"
+      "MetaAlcancada": "0.86692976190476",
+      "RepFaturamento": "0.038678479479277"
     },
     {
       "Juros": "0.098754206967642",
@@ -162,67 +162,67 @@
       "CodFilial": "49",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "118354.25",
       "TicketMedio": "0",
       "MetaAlcancada": "0.53797386363636",
-      "RepFaturamento": "0.012591916374392"
+      "RepFaturamento": "0.012572453774088"
     },
     {
-      "Juros": "0.071239754526412",
+      "Juros": "0.071219249040747",
       "Filial": "03-FELIZ",
-      "Margem": "0.36232182570831",
-      "Projecao": "0.80219482754941",
+      "Margem": "0.36231677518903",
+      "Projecao": "0.80242579592885",
       "CodFilial": "3",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "312238.9098",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "312328.8098",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.70963388590909",
-      "RepFaturamento": "0.033219645606582"
+      "MetaAlcancada": "0.70983820409091",
+      "RepFaturamento": "0.03317784974791"
     },
     {
-      "Juros": "0.10827314661872",
+      "Juros": "0.10824834838086",
       "Filial": "16-VALREAL",
-      "Margem": "0.36746964461234",
-      "Projecao": "0.62330930464531",
+      "Margem": "0.36748506036406",
+      "Projecao": "0.62345209640732",
       "CodFilial": "16",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "209527.8201",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "209575.8201",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.55138900026316",
-      "RepFaturamento": "0.022292032510939"
+      "MetaAlcancada": "0.55151531605263",
+      "RepFaturamento": "0.022262675910446"
     },
     {
-      "Juros": "0.096135419912937",
+      "Juros": "0.095818145451901",
       "Filial": "02-BOMPSTA",
-      "Margem": "0.36024759083789",
-      "Projecao": "0.84135823697391",
+      "Margem": "0.36038595209842",
+      "Projecao": "0.84420833436522",
       "CodFilial": "2",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "186069.6101",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "186699.9201",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.7442784404",
-      "RepFaturamento": "0.019796272378853"
+      "MetaAlcancada": "0.7467996804",
+      "RepFaturamento": "0.019832630556852"
     },
     {
-      "Juros": "0.038906024220784",
+      "Juros": "0.03888495464235",
       "Filial": "45-ARRMEIO",
-      "Margem": "0.37063002800147",
-      "Projecao": "0.81546085493384",
+      "Margem": "0.37066554996184",
+      "Projecao": "0.81590270748582",
       "CodFilial": "45",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "165914.9201",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "166004.8201",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.72136921782609",
-      "RepFaturamento": "0.01765197953739"
+      "MetaAlcancada": "0.7217600873913",
+      "RepFaturamento": "0.017634245724029"
     },
     {
       "Juros": "0.034242936719273",
@@ -232,11 +232,11 @@
       "CodFilial": "11",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "161444.1",
       "TicketMedio": "0",
       "MetaAlcancada": "0.73383681818182",
-      "RepFaturamento": "0.017176321140465"
+      "RepFaturamento": "0.01714977268961"
     },
     {
       "Juros": "0.088531527762487",
@@ -246,11 +246,11 @@
       "CodFilial": "42",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "203780.9598",
       "TicketMedio": "0",
       "MetaAlcancada": "1.018904799",
-      "RepFaturamento": "0.02168061395763"
+      "RepFaturamento": "0.021647103480651"
     },
     {
       "Juros": "0.038491930699093",
@@ -260,11 +260,11 @@
       "CodFilial": "35",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "152041.4797",
       "TicketMedio": "0",
       "MetaAlcancada": "0.84467488722222",
-      "RepFaturamento": "0.016175959864738"
+      "RepFaturamento": "0.016150957614722"
     },
     {
       "Juros": "0",
@@ -274,11 +274,11 @@
       "CodFilial": "97",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "4990.91",
       "TicketMedio": "0",
       "MetaAlcancada": "-",
-      "RepFaturamento": "0.00053099167416561"
+      "RepFaturamento": "0.00053017095090067"
     },
     {
       "Juros": "0.088223677573257",
@@ -288,11 +288,11 @@
       "CodFilial": "7",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "251109.9096",
       "TicketMedio": "0",
       "MetaAlcancada": "0.55802202133333",
-      "RepFaturamento": "0.026716023991232"
+      "RepFaturamento": "0.02667473057082"
     },
     {
       "Juros": "0.21969863304143",
@@ -302,39 +302,39 @@
       "CodFilial": "29",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "153172.1401",
       "TicketMedio": "0",
       "MetaAlcancada": "0.6126885604",
-      "RepFaturamento": "0.016296252809053"
+      "RepFaturamento": "0.016271064629157"
     },
     {
-      "Juros": "0.095804230423475",
+      "Juros": "0.095581879185771",
       "Filial": "22-CAMPBOM",
-      "Margem": "0.38638353408399",
-      "Projecao": "0.86389109758454",
+      "Margem": "0.38650351789393",
+      "Projecao": "0.86590075942029",
       "CodFilial": "22",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "343895.11",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "344695.11",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.76421135555556",
-      "RepFaturamento": "0.036587604303878"
+      "MetaAlcancada": "0.76598913333333",
+      "RepFaturamento": "0.036616034799167"
     },
     {
-      "Juros": "0.11131927534112",
+      "Juros": "0.11506283495873",
       "Filial": "38-BENTOGO",
-      "Margem": "0.34304866511514",
-      "Projecao": "0.68651511594203",
+      "Margem": "0.34365941003542",
+      "Projecao": "0.69353828115942",
       "CodFilial": "38",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "182190.55",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "184054.39",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.60730183333333",
-      "RepFaturamento": "0.019383572366894"
+      "MetaAlcancada": "0.61351463333333",
+      "RepFaturamento": "0.019551603007015"
     },
     {
       "Juros": "0.00039599007940643",
@@ -344,11 +344,11 @@
       "CodFilial": "46",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "479.81",
       "TicketMedio": "0",
       "MetaAlcancada": "-",
-      "RepFaturamento": "5.1047827987562e-05"
+      "RepFaturamento": "5.0968926298341e-05"
     },
     {
       "Juros": "0.14517972385626",
@@ -358,25 +358,25 @@
       "CodFilial": "18",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "199597.6004",
       "TicketMedio": "0",
       "MetaAlcancada": "0.66532533466667",
-      "RepFaturamento": "0.021235539009085"
+      "RepFaturamento": "0.021202716458834"
     },
     {
-      "Juros": "0.093581184711332",
+      "Juros": "0.093431746512631",
       "Filial": "12-IVOTI",
-      "Margem": "0.35789783833114",
-      "Projecao": "0.70612788537549",
+      "Margem": "0.35804568805748",
+      "Projecao": "0.70725729249012",
       "CodFilial": "12",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "137423.35",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "137643.15",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.59749282608696",
-      "RepFaturamento": "0.014620711390497"
+      "MetaAlcancada": "0.59844847826087",
+      "RepFaturamento": "0.014621461761575"
     },
     {
       "Juros": "0.23032482688568",
@@ -386,25 +386,25 @@
       "CodFilial": "65",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "140435.0701",
       "TicketMedio": "0",
       "MetaAlcancada": "0.80248611485714",
-      "RepFaturamento": "0.014941133577637"
+      "RepFaturamento": "0.014918039927532"
     },
     {
-      "Juros": "0.083791974529094",
+      "Juros": "0.083772044029515",
       "Filial": "17-CHARQ",
-      "Margem": "0.37323586405327",
-      "Projecao": "0.79077753803313",
+      "Margem": "0.37322972061132",
+      "Projecao": "0.79096567467909",
       "CodFilial": "17",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "293804.2699",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "293874.1699",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.69953397595238",
-      "RepFaturamento": "0.031258351914021"
+      "MetaAlcancada": "0.69970040452381",
+      "RepFaturamento": "0.031217462967881"
     },
     {
       "Juros": "0.097357631642783",
@@ -414,11 +414,11 @@
       "CodFilial": "21",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "184166.8701",
       "TicketMedio": "0",
       "MetaAlcancada": "0.613889567",
-      "RepFaturamento": "0.019593836530861"
+      "RepFaturamento": "0.019563551465628"
     },
     {
       "Juros": "0.058404231273419",
@@ -428,11 +428,11 @@
       "CodFilial": "68",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "141087.55",
       "TicketMedio": "0",
       "MetaAlcancada": "0.78381972222222",
-      "RepFaturamento": "0.015010552059329"
+      "RepFaturamento": "0.014987351113073"
     },
     {
       "Juros": "0.081138574727348",
@@ -442,11 +442,11 @@
       "CodFilial": "14",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "196860.86",
       "TicketMedio": "0",
       "MetaAlcancada": "0.6151901875",
-      "RepFaturamento": "0.02094437239483"
+      "RepFaturamento": "0.020911999884054"
     },
     {
       "Juros": "0.087511712272901",
@@ -456,11 +456,11 @@
       "CodFilial": "44",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "118409.98",
       "TicketMedio": "0",
       "MetaAlcancada": "0.5920499",
-      "RepFaturamento": "0.0125978455869"
+      "RepFaturamento": "0.012578373822155"
     },
     {
       "Juros": "0.14325098236486",
@@ -470,67 +470,67 @@
       "CodFilial": "56",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "331792.8395",
       "TicketMedio": "0",
       "MetaAlcancada": "0.94797954142857",
-      "RepFaturamento": "0.035300022505368"
+      "RepFaturamento": "0.03524546129258"
     },
     {
-      "Juros": "0.093321351585154",
+      "Juros": "0.093713653254591",
       "Filial": "54-TEOTCAN",
-      "Margem": "0.36821805190957",
-      "Projecao": "0.78284728166667",
+      "Margem": "0.36842099830881",
+      "Projecao": "0.78484654978261",
       "CodFilial": "54",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "249306.7497",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "249943.4397",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.69251874916667",
-      "RepFaturamento": "0.026524182644846"
+      "MetaAlcancada": "0.6942873325",
+      "RepFaturamento": "0.026550819609477"
     },
     {
-      "Juros": "0.206592686063",
+      "Juros": "0.2067740242127",
       "Filial": "61-ENCANTA",
-      "Margem": "0.34793814527596",
-      "Projecao": "0.86348443601023",
+      "Margem": "0.34584454010124",
+      "Projecao": "0.87787753063939",
       "CodFilial": "61",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "259709.5496",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "264038.5496",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.76385161647059",
-      "RepFaturamento": "0.027630954783577"
+      "MetaAlcancada": "0.77658396941177",
+      "RepFaturamento": "0.028048105238497"
     },
     {
-      "Juros": "0.028455245450793",
+      "Juros": "0.028302012083565",
       "Filial": "69-NOVAPET",
-      "Margem": "0.35280034768298",
-      "Projecao": "0.56680129921212",
+      "Margem": "0.35200445896505",
+      "Projecao": "0.54509312678261",
       "CodFilial": "69",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "143880.3298",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "144659.3298",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.47960109933333",
-      "RepFaturamento": "0.015307680803702"
+      "MetaAlcancada": "0.482197766",
+      "RepFaturamento": "0.015366771678255"
     },
     {
       "Juros": "0.096807814690416",
       "Filial": "79-IMIGRAN",
-      "Margem": "0.37930845813728",
+      "Margem": "0.37930845813729",
       "Projecao": "0.77716672073781",
       "CodFilial": "79",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "113436.4502",
       "TicketMedio": "0",
       "MetaAlcancada": "0.68749363757576",
-      "RepFaturamento": "0.012068703022716"
+      "RepFaturamento": "0.012050049123172"
     },
     {
       "Juros": "0.00045372016777454",
@@ -540,11 +540,11 @@
       "CodFilial": "80",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "786564.1101",
       "TicketMedio": "0",
       "MetaAlcancada": "1.3109401835",
-      "RepFaturamento": "0.083683936127997"
+      "RepFaturamento": "0.083554590685077"
     },
     {
       "Juros": "0.072166337756761",
@@ -554,11 +554,11 @@
       "CodFilial": "82",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "165180.3399",
       "TicketMedio": "0",
       "MetaAlcancada": "0.75081972681818",
-      "RepFaturamento": "0.017573826260691"
+      "RepFaturamento": "0.017546663409053"
     },
     {
       "Juros": "0.089786047103928",
@@ -568,11 +568,11 @@
       "CodFilial": "84",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "108881.4499",
       "TicketMedio": "0",
       "MetaAlcancada": "0.83754961461538",
-      "RepFaturamento": "0.011584088546574"
+      "RepFaturamento": "0.01156618368773"
     },
     {
       "Juros": "0.2081499758371",
@@ -582,25 +582,25 @@
       "CodFilial": "89",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "217841.6299",
       "TicketMedio": "0",
       "MetaAlcancada": "0.77800582107143",
-      "RepFaturamento": "0.023176553326661"
+      "RepFaturamento": "0.023140730662311"
     },
     {
-      "Juros": "0.11634644125254",
+      "Juros": "0.11626117185811",
       "Filial": "90-TAQUARA",
-      "Margem": "0.35028914553392",
-      "Projecao": "0.98581514177391",
+      "Margem": "0.35011396221102",
+      "Projecao": "0.98653816786087",
       "CodFilial": "90",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
-      "Faturamento": "218016.8102",
+      "Atualizacao": "27/08/2026 11:35:31",
+      "Faturamento": "218176.7102",
       "TicketMedio": "0",
-      "MetaAlcancada": "0.8720672408",
-      "RepFaturamento": "0.023195191066227"
+      "MetaAlcancada": "0.8727068408",
+      "RepFaturamento": "0.023176325341694"
     },
     {
       "Juros": "0.12697499486672",
@@ -610,11 +610,11 @@
       "CodFilial": "91",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "181014.5401",
       "TicketMedio": "0",
       "MetaAlcancada": "0.60338180033333",
-      "RepFaturamento": "0.019258454609684"
+      "RepFaturamento": "0.019228687924981"
     },
     {
       "Juros": "0.20275299116818",
@@ -624,11 +624,11 @@
       "CodFilial": "92",
       "DataChave": "20260827",
       "PrecoMedio": "0",
-      "Atualizacao": "27/08/2026 11:04:35",
+      "Atualizacao": "27/08/2026 11:35:31",
       "Faturamento": "316301.0801",
       "TicketMedio": "0",
       "MetaAlcancada": "0.90371737171429",
-      "RepFaturamento": "0.033651827034086"
+      "RepFaturamento": "0.033599813342161"
     }
   ],
   "Departamento": "1"
