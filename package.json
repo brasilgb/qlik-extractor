@@ -1,0 +1,16 @@
+{
+  "name": "qlik-extractor",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Qlik Sense metadata and JSON extractor isolated from Solara.",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "build": "pnpm -r build",
+    "lint": "pnpm -r lint"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}

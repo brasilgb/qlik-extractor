@@ -1,0 +1,70 @@
+name: qlik-extractor
+
+services:
+  postgres:
+    image: postgres:17-alpine
+    env_file:
+      - .env
+    environment:
+      POSTGRES_DB: qlik_extractor
+      POSTGRES_USER: qlik_extractor
+    volumes:
+      - qlik_extractor_db:/var/lib/postgresql/data
+    networks:
+      - qlik-extractor-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U qlik_extractor -d qlik_extractor"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+
+  api:
+    build: ./backend
+    env_file:
+      - .env
+    environment:
+      NODE_ENV: production
+      PORT: "3001"
+      DATABASE_URL: ${DATABASE_URL}
+      OUTPUT_DIR: /app/output
+      QLIK_CERT_PATH: /app/certs
+    ports:
+      - "127.0.0.1:8200:3001"
+    volumes:
+      - ./certs:/app/certs:ro
+      - ./output:/app/output
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - qlik-extractor-network
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:3001/health"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./frontend
+      args:
+        VITE_BASE_PATH: /qlik-extractor/
+        VITE_API_BASE_URL: /qlik-extractor/api
+    ports:
+      - "127.0.0.1:3200:3000"
+    depends_on:
+      api:
+        condition: service_healthy
+    networks:
+      - qlik-extractor-network
+    restart: unless-stopped
+
+volumes:
+  qlik_extractor_db:
+
+networks:
+  qlik-extractor-network:
